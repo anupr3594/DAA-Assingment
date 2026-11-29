@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/anupr3594/DAA-Assingment/tree/master/0004-median-of-two-sorted-arrays) |
+| [0048-rotate-image](https://github.com/anupr3594/DAA-Assingment/tree/master/0048-rotate-image) |
 | [0053-maximum-subarray](https://github.com/anupr3594/DAA-Assingment/tree/master/0053-maximum-subarray) |
 | [0088-merge-sorted-array](https://github.com/anupr3594/DAA-Assingment/tree/master/0088-merge-sorted-array) |
 | [0162-find-peak-element](https://github.com/anupr3594/DAA-Assingment/tree/master/0162-find-peak-element) |
@@ -98,6 +99,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/anupr3594/DAA-Assingment/tree/master/0048-rotate-image) |
 | [0507-perfect-number](https://github.com/anupr3594/DAA-Assingment/tree/master/0507-perfect-number) |
 ## Hash Table
 |  |
@@ -136,4 +138,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0547-number-of-provinces](https://github.com/anupr3594/DAA-Assingment/tree/master/0547-number-of-provinces) |
+## Matrix
+|  |
+| ------- |
+| [0048-rotate-image](https://github.com/anupr3594/DAA-Assingment/tree/master/0048-rotate-image) |
 <!---LeetCode Topics End-->
