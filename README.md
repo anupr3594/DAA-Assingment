@@ -100,6 +100,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0048-rotate-image](https://github.com/anupr3594/DAA-Assingment/tree/master/0048-rotate-image) |
+| [0263-ugly-number](https://github.com/anupr3594/DAA-Assingment/tree/master/0263-ugly-number) |
 | [0507-perfect-number](https://github.com/anupr3594/DAA-Assingment/tree/master/0507-perfect-number) |
 ## Hash Table
 |  |
