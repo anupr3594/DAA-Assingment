@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/anupr3594/DAA-Assingment/tree/master/0001-two-sum) |
 | [0004-median-of-two-sorted-arrays](https://github.com/anupr3594/DAA-Assingment/tree/master/0004-median-of-two-sorted-arrays) |
 | [0048-rotate-image](https://github.com/anupr3594/DAA-Assingment/tree/master/0048-rotate-image) |
 | [0053-maximum-subarray](https://github.com/anupr3594/DAA-Assingment/tree/master/0053-maximum-subarray) |
@@ -105,6 +106,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/anupr3594/DAA-Assingment/tree/master/0001-two-sum) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/anupr3594/DAA-Assingment/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 ## Binary Indexed Tree
 |  |
