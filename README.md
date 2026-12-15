@@ -75,6 +75,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/anupr3594/DAA-Assingment/tree/master/0005-longest-palindromic-substring) |
 | [0125-valid-palindrome](https://github.com/anupr3594/DAA-Assingment/tree/master/0125-valid-palindrome) |
+| [0606-construct-string-from-binary-tree](https://github.com/anupr3594/DAA-Assingment/tree/master/0606-construct-string-from-binary-tree) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/anupr3594/DAA-Assingment/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 ## Stack
 |  |
@@ -120,15 +121,18 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0145-binary-tree-postorder-traversal](https://github.com/anupr3594/DAA-Assingment/tree/master/0145-binary-tree-postorder-traversal) |
+| [0606-construct-string-from-binary-tree](https://github.com/anupr3594/DAA-Assingment/tree/master/0606-construct-string-from-binary-tree) |
 ## Depth-First Search
 |  |
 | ------- |
 | [0145-binary-tree-postorder-traversal](https://github.com/anupr3594/DAA-Assingment/tree/master/0145-binary-tree-postorder-traversal) |
 | [0547-number-of-provinces](https://github.com/anupr3594/DAA-Assingment/tree/master/0547-number-of-provinces) |
+| [0606-construct-string-from-binary-tree](https://github.com/anupr3594/DAA-Assingment/tree/master/0606-construct-string-from-binary-tree) |
 ## Binary Tree
 |  |
 | ------- |
 | [0145-binary-tree-postorder-traversal](https://github.com/anupr3594/DAA-Assingment/tree/master/0145-binary-tree-postorder-traversal) |
+| [0606-construct-string-from-binary-tree](https://github.com/anupr3594/DAA-Assingment/tree/master/0606-construct-string-from-binary-tree) |
 ## Breadth-First Search
 |  |
 | ------- |
